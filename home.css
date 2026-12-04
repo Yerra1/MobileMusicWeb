@@ -1,0 +1,39 @@
+/* Home screen — aligned to the Figma mobile frame */
+:root{--home-bg:#17090d;--home-muted:#aaa0a4}
+body:before{background:radial-gradient(ellipse at 50% 15%,rgba(91,19,39,.32),transparent 54%),linear-gradient(180deg,#18090d 0%,#260a16 56%,#10080d 100%);filter:none;opacity:1;animation:none}
+body:after{background:linear-gradient(180deg,rgba(0,0,0,.12),transparent 35%,rgba(0,0,0,.18))}
+.home-app{width:min(100%,520px);padding:12px 12px calc(90px + env(safe-area-inset-bottom))}
+.home-top{display:flex;align-items:center;gap:10px;margin:0 0 8px}
+.home-search{height:34px;min-width:0;flex:1;display:flex;align-items:center;gap:8px;padding:0 10px;border:1px solid rgba(255,255,255,.16);border-radius:22px;background:rgba(255,255,255,.12);box-shadow:inset 0 1px 0 rgba(255,255,255,.08);backdrop-filter:blur(18px)}
+.home-search svg,.home-profile svg{width:18px;height:18px;fill:none;stroke:#e6dfe2;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.home-search input{width:100%;min-width:0;border:0;outline:0;background:transparent;color:#fff;font-size:14px}
+.home-search input::placeholder{color:#c8bdc1}
+.home-profile{width:34px;height:34px;display:grid;place-items:center;border:1px solid rgba(255,255,255,.16);border-radius:50%;background:rgba(255,255,255,.12)}
+.home-section-title{display:flex;align-items:center;margin:9px 0 7px}
+.home-section-title h1,.home-section-title h2{font-size:25px;line-height:1.08;font-weight:800;letter-spacing:-.035em;color:#fff;margin:0}
+.home-section-title h2{font-size:24px}
+.home-cards{display:flex;gap:10px;overflow-x:auto;padding:0 0 3px;scrollbar-width:none;scroll-snap-type:x mandatory}
+.home-cards::-webkit-scrollbar{display:none}
+.home-cards .music-card{width:94px;flex:0 0 94px;scroll-snap-align:start;text-align:left}
+.home-cards .album-art{width:94px;height:94px;border-radius:9px;padding:0}
+.home-cards .album-art strong{display:none}
+.home-cards .music-card .name{margin-top:5px;font-size:10px;font-weight:500;white-space:nowrap}
+.home-cards .music-card .sub{margin-top:1px;font-size:9px;white-space:nowrap}
+.home-banner{height:112px;margin:13px 0 10px;padding:12px 15px;position:relative;overflow:hidden;display:flex;align-items:center;border-radius:10px;background:linear-gradient(105deg,#07080b 0%,#17191d 55%,#090a0d 100%);box-shadow:0 12px 26px rgba(0,0,0,.26)}
+.banner-title{font-size:37px;line-height:.78;font-weight:950;letter-spacing:-.055em;color:#eee;z-index:1}
+.banner-portrait{position:absolute;right:12px;bottom:-13px;width:110px;height:104px;border-radius:48% 48% 8px 8px;background:radial-gradient(ellipse at 50% 25%,#a7a7a9 0 15%,transparent 16%),radial-gradient(ellipse at 50% 85%,#34363a 0 43%,transparent 44%),linear-gradient(110deg,transparent 0 30%,rgba(255,255,255,.12) 50%,transparent 70%);filter:grayscale(1)}
+.home-track-section{padding-bottom:10px}
+.home-track-list{display:grid;gap:0}
+.home-track{min-height:58px;display:flex;align-items:center;gap:10px;padding:5px 2px;color:#fff}
+.home-track-art{width:42px;height:42px;flex:0 0 42px;border-radius:10px;box-shadow:0 5px 14px rgba(0,0,0,.25)}
+.home-track-copy{min-width:0;flex:1;display:flex;flex-direction:column;gap:3px}
+.home-track-name{font-size:12px;line-height:1.2;font-weight:500;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.home-track-artist{font-size:10px;color:#b8adb2}
+.home-track-duration{font-size:10px;color:#c0b7bb;font-variant-numeric:tabular-nums}
+.home-track-more{border:0;background:transparent;color:#d5cbd0;font-size:19px;padding:6px 8px}
+.home-bottom{width:min(calc(100% - 28px),440px);height:52px;bottom:max(10px,env(safe-area-inset-bottom));padding:4px 7px;background:rgba(83,72,78,.76);border-color:rgba(255,255,255,.2);backdrop-filter:blur(25px)}
+.home-bottom a{display:grid;place-items:center;border-radius:24px;color:#c9c0c4}
+.home-bottom a svg{width:23px;height:23px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.home-bottom a.selected{background:rgba(255,255,255,.22);color:#fff}
+@media(min-width:600px){.home-app{padding-top:24px}.home-cards .music-card{width:112px;flex-basis:112px}.home-cards .album-art{width:112px;height:112px}.home-banner{height:145px}.banner-title{font-size:48px}}
+@media(prefers-reduced-motion:reduce){.home-app *{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
